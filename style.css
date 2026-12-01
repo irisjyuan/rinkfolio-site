@@ -1,3 +1,4 @@
+@font-face { font-family: Figtree; src: url(fonts/Figtree.ttf) format("truetype"); font-weight: 300 900; font-display: swap; }
 :root {
   --ink: #111111;
   --muted: #6b6b70;
@@ -16,7 +17,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--ink);
-  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+  font: 17px/1.6 Figtree, -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
   -webkit-text-size-adjust: 100%;
 }
 main { max-width: 680px; margin: 0 auto; padding: 32px 16px 64px; }

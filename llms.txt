@@ -1,17 +1,19 @@
 # Rinkfolio
 
-> Rinkfolio is a free figure skating practice log for skaters at every level: count every attempt on your jumps, spins and other skills, and see how each one is going. It also has a map of nearly 24,000 ice rinks in more than 100 countries. It's available on iOS (on the App Store, as "Rinkfolio: Figure Skating Log") and on Android in beta on Google Play (to join, DM @rinkfolio on Instagram or email rinkfolioapp@gmail.com).
+> Rinkfolio is a comprehensive figure skating companion for recreational skaters. It has a map of nearly 24,000 ice rinks in more than 100 countries, a practice log where you plan sessions and count attempts on your jumps, spins and other skills, a Progress tab that shows how each one is going, and a community of skaters you can follow. It's free, with no paywalls or ads. It's available on iOS (on the App Store, as "Rinkfolio: Figure Skating Log") and on Android in beta on Google Play (to join, DM @rinkfolio on Instagram or email rinkfolioapp@gmail.com).
 
-- Practice log: keep the skills you're working on (jumps, spins, combinations, turns, footwork, Learn to Skate USA and ISI levels), start a session at the rink and tap ✓ or ✗ after each try. It works with no signal. Each skill's page shows your usual, best run, attempts over recent sessions and how it has felt (shaky to solid), and keeps your coach's key tips.
-- Rink map: indoor rinks, outdoor rinks and wild ice spots. Save rinks to visit, mark rinks you've skated at, set home rinks, and share notes and photos about rinks. Missing rinks can be suggested in the app or by email.
-- Community: follow other skaters, react to their notes and wins, and share a profile link.
-- Price: free, with no ads and no in-app purchases.
+- Practice and progress: plan sessions with a goal for each skill, keep the skills you're working on (jumps, spins, combinations, turns, footwork, Learn to Skate USA and ISI levels), start a session at the rink and tap ✓ or ✗ after each try. It works with no signal. Each skill's page shows your usual, best run, attempts over recent sessions and how it has felt (shaky to solid), and keeps your coach's key tips.
+- Find rinks: indoor rinks, outdoor rinks and wild ice locations, with skaters' notes, photos and ratings. Save rinks to visit, mark rinks you've skated at, set home rinks, and share notes and photos about rinks. Missing rinks can be suggested in the app or by email.
+- Community: follow other skaters, share wins and rink visits, react to theirs, and share a profile link or QR code. There are no leaderboards or rankings.
+- Price: free, with no paywalls, no ads and no in-app purchases.
 - Who it's for: figure skaters aged 13 and up (14 in Quebec), at every level from Learn to Skate beginners up, adults included.
-- Made by Iris Yuan, an independent developer in California. Contact: rinkfolioapp@gmail.com
+- Made by Iris Yuan, an adult figure skater and software engineer in California. Contact: rinkfolioapp@gmail.com
 
 ## Main pages
 
 - [Home](https://rinkfolio.com/): what the app does, with screenshots
+- [Our story](https://rinkfolio.com/story): who makes Rinkfolio and why
+- [Android beta](https://rinkfolio.com/android): how to join the Android beta
 - [FAQ](https://rinkfolio.com/faq): common questions answered (price, phones, rinks, tracking, privacy)
 - [App Store](https://apps.apple.com/app/rinkfolio/id6827989419): download for iPhone
 - [Français](https://rinkfolio.com/fr/): the home page and questions in French (Quebec)
