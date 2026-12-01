@@ -332,3 +332,15 @@ details p { color: var(--muted); margin: 10px 0 0; max-width: 64ch; }
   .story-letter { grid-template-columns: 1fr; gap: 28px; }
   .story-letter .photo { position: static; max-width: 260px; }
 }
+
+/* Our story: follow along */
+.socials { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 8px; }
+.social-card { background: var(--soft); border-radius: 22px; padding: 22px 24px; display: flex; flex-direction: column; gap: 4px; }
+.social-card b { font-size: 19px; }
+.social-card span { color: var(--muted); font-size: 16px; line-height: 1.5; }
+.social-card .handle { font-size: 14px; margin-top: 4px; }
+.social-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.social-links a { background: var(--bg); color: var(--ink); border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; font-size: 15px; font-weight: 600; text-decoration: none; }
+.social-links a:hover { border-color: var(--blue); }
+.prose .contact-line { color: var(--muted); font-size: 16px; margin-top: 22px; }
+@media (max-width: 760px) { .socials { grid-template-columns: 1fr; } }
