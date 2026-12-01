@@ -319,3 +319,16 @@ details p { color: var(--muted); margin: 10px 0 0; max-width: 64ch; }
 .faqcols > div > h2 { margin-top: 18px; }
 @media (min-width: 761px) { .faqcols { row-gap: 56px; } }
 @media (max-width: 760px) { .faqcols > div > h2 { margin-top: 44px; } .faqcols > div:first-child > h2 { margin-top: 10px; } }
+
+/* Our story: photo beside Iris's letter */
+.story-letter { display: grid; grid-template-columns: 300px 1fr; gap: 60px; align-items: start; }
+.story-letter .photo { position: sticky; top: 100px; }
+.story-letter .photo img { display: block; width: 100%; border-radius: 28px; }
+.story-letter .prose { max-width: 72ch; }
+.prose ol { margin: 0 0 20px; padding-left: 24px; }
+.prose ol li { margin: 0 0 14px; padding-left: 6px; }
+.prose .signoff { font-weight: 700; font-size: 20px; margin-top: 8px; }
+@media (max-width: 760px) {
+  .story-letter { grid-template-columns: 1fr; gap: 28px; }
+  .story-letter .photo { position: static; max-width: 260px; }
+}
