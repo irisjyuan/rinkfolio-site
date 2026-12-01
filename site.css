@@ -167,7 +167,7 @@ section.tight { padding-top: 0; }
 /* founder */
 .founder { display: grid; grid-template-columns: 300px 1fr; gap: 60px; align-items: center; }
 .founder.no-photo { grid-template-columns: 1fr; max-width: 760px; }
-.founder .photo img { display: block; width: 100%; border-radius: 28px; aspect-ratio: 4 / 5; object-fit: cover; }
+.founder .photo img { display: block; width: 100%; border-radius: 28px; }
 .note { font-size: 24px; line-height: 1.45; letter-spacing: -.01em; max-width: 38ch; margin: 14px 0 0; }
 .sig { margin-top: 18px; color: var(--muted); font-size: 16px; }
 .sig a { font-weight: 600; text-decoration: none; }
