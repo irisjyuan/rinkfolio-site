@@ -311,3 +311,7 @@ details p { color: var(--muted); margin: 10px 0 0; max-width: 64ch; }
   .legal h2 { font-size: 23px; margin-top: 38px; }
   .legal p, .legal li { font-size: 16.5px; }
 }
+
+.lead.full { max-width: none; }
+.plain { color: var(--ink); font-weight: 600; text-decoration: none; }
+.plain:hover { opacity: .75; }
