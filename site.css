@@ -286,3 +286,29 @@ details p { color: var(--muted); margin: 10px 0 0; max-width: 64ch; }
   .faqcols h2 { margin-top: 30px; }
   .site-footer .cols { grid-template-columns: 1fr 1fr; }
 }
+
+/* support, legal and 404 pages */
+.legal .wrap { padding-top: 64px; padding-bottom: 16px; }
+.legal h1 { font-size: 46px; margin-bottom: 8px; }
+.legal h2 { font-size: 26px; margin: 48px 0 10px; letter-spacing: -.02em; scroll-margin-top: 90px; }
+.legal h3 { font-size: 19px; margin: 28px 0 6px; }
+.legal p, .legal li { font-size: 17.5px; line-height: 1.65; }
+.legal p { margin: 0 0 16px; }
+.legal ul { padding-left: 22px; margin: 0 0 18px; }
+.legal li { margin: 6px 0; }
+.legal .updated { margin: 0 0 28px; }
+.legal .card { background: var(--soft); border-radius: 20px; padding: 20px 24px; margin: 20px 0; }
+.legal .card p:last-child, .legal .card ul:last-child { margin-bottom: 0; }
+.legal nav.links { display: flex; flex-direction: column; border-top: 1px solid var(--line); margin-top: 24px; }
+.legal nav.links a { padding: 16px 0; border-bottom: 1px solid var(--line); color: var(--ink); text-decoration: none; font-weight: 600; display: flex; justify-content: space-between; }
+.legal nav.links a::after { content: "›"; color: var(--muted); }
+.legal table { width: 100%; border-collapse: collapse; margin: 16px 0 24px; font-size: 16px; display: block; overflow-x: auto; }
+.legal th, .legal td { text-align: left; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+.legal .hero { text-align: center; padding-top: 30px; background: none; }
+.legal .hero img { width: 68px; height: 68px; }
+@media (max-width: 760px) {
+  .legal .wrap { padding-top: 36px; }
+  .legal h1 { font-size: 34px; }
+  .legal h2 { font-size: 23px; margin-top: 38px; }
+  .legal p, .legal li { font-size: 16.5px; }
+}
