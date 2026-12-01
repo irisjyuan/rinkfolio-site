@@ -26,23 +26,23 @@
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --ink: #f4f7fb;
-    --muted: #b4c0cf;
-    --line: #2c3c55;
-    --bg: #111c30;
-    --soft: #1a2840;
-    --ice: #1a2840;
+    --ink: #ffffff;
+    --muted: #aeaeb2;
+    --line: #38383a;
+    --bg: #1c1c1e;
+    --soft: #2c2c2e;
+    --ice: #2c2c2e;
     --blue: #5a9ef0;
     --link: #8bbdf5;
     --badge-bg: #ffffff;
     --badge-fg: #000000;
-    --frame: #3a4659;
-    --header-bg: rgba(17, 28, 48, .82);
-    --hero-a: rgba(93, 202, 165, .34); --hero-b: rgba(127, 119, 221, .38); --hero-top: #15284a;
+    --frame: #3a3a3c;
+    --header-bg: rgba(28, 28, 30, .82);
+    --hero-a: rgba(93, 202, 165, .32); --hero-b: rgba(127, 119, 221, .36); --hero-top: #1c1c1e;
     --practice-bg: linear-gradient(135deg, rgba(93, 202, 165, .26), rgba(93, 202, 165, .1)); --practice-c: #6fd8b3;
     --rinks-bg: linear-gradient(135deg, rgba(90, 158, 240, .28), rgba(90, 158, 240, .1)); --rinks-c: #8bbdf5;
     --people-bg: linear-gradient(135deg, rgba(219, 123, 186, .26), rgba(149, 140, 242, .12)); --people-c: #ec9bcf;
-    --map-bg: #1a3563; --map-text: #c9d7e8; --map-eyebrow: #6fd8b3;
+    --map-bg: #2c2c2e; --map-text: #c7c7cc; --map-eyebrow: #6fd8b3;
     --final-a: rgba(93, 202, 165, .34); --final-b: rgba(55, 138, 221, .34); --final-c: rgba(127, 119, 221, .4);
     --shadow: 0 30px 60px -22px rgba(0, 0, 0, .55);
     --aurora: linear-gradient(100deg, #6fd8b3, #6aa8f2 55%, #a49df3);
