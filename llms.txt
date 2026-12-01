@@ -1,6 +1,6 @@
 # Rinkfolio
 
-> Rinkfolio is a comprehensive figure skating companion for recreational skaters. It has a map of nearly 24,000 ice rinks in more than 100 countries, a practice log where you plan sessions and count attempts on your jumps, spins and other skills, a Progress tab that shows how each one is going, and a community of skaters you can follow. It's free, with no paywalls or ads. It's available on iOS (on the App Store, as "Rinkfolio: Figure Skating Log") and on Android in beta on Google Play (to join, DM @rinkfolio on Instagram or email rinkfolioapp@gmail.com).
+> Rinkfolio is a comprehensive figure skating companion for recreational skaters. It has a practice log where you plan sessions and count attempts on your jumps, spins and other skills, a Progress tab that shows how each one is going, a map of nearly 24,000 ice rinks in more than 100 countries, and a community of skaters you can follow. It's free, with no paywalls or ads. It's available on iOS (on the App Store, as "Rinkfolio: Figure Skating Log") and on Android in beta on Google Play (to join, DM @rinkfolio on Instagram or email rinkfolioapp@gmail.com).
 
 - Practice and progress: plan sessions with a goal for each skill, keep the skills you're working on (jumps, spins, combinations, turns, footwork, Learn to Skate USA and ISI levels), start a session at the rink and tap ✓ or ✗ after each try. It works with no signal. Each skill's page shows your usual, best run, attempts over recent sessions and how it has felt (shaky to solid), and keeps your coach's key tips.
 - Find rinks: indoor rinks, outdoor rinks and wild ice locations, with skaters' notes, photos and ratings. Save rinks to visit, mark rinks you've skated at, set home rinks, and share notes and photos about rinks. Missing rinks can be suggested in the app or by email.
@@ -14,7 +14,7 @@
 - [Home](https://rinkfolio.com/): what the app does, with screenshots
 - [Our story](https://rinkfolio.com/story): who makes Rinkfolio and why
 - [Android beta](https://rinkfolio.com/android): how to join the Android beta
-- [FAQ](https://rinkfolio.com/faq): common questions answered (price, phones, rinks, tracking, privacy)
+- [FAQ](https://rinkfolio.com/faq): common questions answered (price, phones, tracking, rinks, privacy)
 - [App Store](https://apps.apple.com/app/rinkfolio/id6827989419): download for iPhone
 - [Français](https://rinkfolio.com/fr/): the home page and questions in French (Quebec)
 - [Support](https://rinkfolio.com/support): help, reporting, rink corrections

@@ -6,7 +6,7 @@
 <title>Skate with me on Rinkfolio</title>
 <meta name="robots" content="noindex">
 <meta name="apple-itunes-app" content="app-id=6827989419">
-<meta name="description" content="Find rinks, log your skating and follow other skaters.">
+<meta name="description" content="Log your skating, find rinks and follow other skaters.">
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="48x48" href="../favicon-48.png">
 <link rel="icon" type="image/png" sizes="96x96" href="../favicon-96.png">
@@ -15,11 +15,11 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Rinkfolio">
 <meta property="og:title" content="Skate with me on Rinkfolio">
-<meta property="og:description" content="Find rinks, log your skating and follow other skaters.">
-<meta property="og:image" content="https://rinkfolio.com/og.png?v=2">
+<meta property="og:description" content="Log your skating, find rinks and follow other skaters.">
+<meta property="og:image" content="https://rinkfolio.com/og.png?v=3">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Rinkfolio: Find rinks and track practice">
+<meta property="og:image:alt" content="Rinkfolio: Track practice and find rinks">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="../style.css">
 <style>
@@ -68,7 +68,7 @@
     <h1 id="title">A skater on Rinkfolio</h1>
     <p class="handle" id="handle" hidden></p>
     <div class="rinks" id="rinks" hidden></div>
-    <p class="about" id="about">Rinkfolio is an app for finding rinks, logging your skating and following other skaters.</p>
+    <p class="about" id="about">Rinkfolio is an app for logging your skating, finding rinks and following other skaters.</p>
   </section>
 
   <section class="join">
@@ -160,7 +160,7 @@
       rinks.appendChild(chip);
     });
     rinks.hidden = rinks.children.length === 0;
-    $("about").textContent = first + " is on Rinkfolio, an app for finding rinks, logging your skating and following other skaters.";
+    $("about").textContent = first + " is on Rinkfolio, an app for logging your skating, finding rinks and following other skaters.";
     $("join-title").textContent = "Join " + first + " on Rinkfolio";
     $("after-text").textContent = "Once you've signed up, come back here to open " + (name ? first + "'s" : "their") + " profile and follow each other.";
   }
