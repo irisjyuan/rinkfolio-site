@@ -315,3 +315,5 @@ details p { color: var(--muted); margin: 10px 0 0; max-width: 64ch; }
 .lead.full { max-width: none; }
 .plain { color: var(--ink); font-weight: 600; text-decoration: none; }
 .plain:hover { opacity: .75; }
+.faqcols > div > details:first-child { border-top: 1px solid var(--line); }
+.faqcols > div > h2 { margin-top: 18px; }
