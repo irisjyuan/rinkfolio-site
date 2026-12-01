@@ -102,7 +102,7 @@ section.tight { padding-top: 0; }
 
 /* hero */
 .hero { position: relative; overflow: hidden; background: radial-gradient(1100px 520px at 10% -5%, var(--hero-a) 0, transparent 60%), radial-gradient(900px 520px at 90% 0%, var(--hero-b) 0, transparent 60%), linear-gradient(var(--hero-top), transparent); }
-.hero .grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 30px; align-items: center; padding: 56px 0 0; }
+.hero .grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 30px; align-items: center; padding-top: 56px; padding-bottom: 0; }
 .hero .sub { font-size: 20px; color: var(--muted); max-width: 34ch; margin: 0 0 28px; }
 .phones { position: relative; height: 600px; }
 .phones .phone { position: absolute; width: 262px; }
@@ -113,8 +113,8 @@ section.tight { padding-top: 0; }
 /* facts */
 .strip { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .strip .wrap { display: grid; grid-template-columns: repeat(3, 1fr); padding-block: 26px; }
-.strip div { padding: 0 18px; border-left: 1px solid var(--line); }
-.strip div:first-child { border: 0; padding-left: 0; }
+.strip .wrap > div { padding: 0 18px; border-left: 1px solid var(--line); }
+.strip .wrap > div:first-child { border: 0; padding-left: 0; }
 .strip b { display: block; font-size: 30px; letter-spacing: -.02em; }
 .strip span { color: var(--muted); font-size: 15px; }
 
@@ -257,7 +257,7 @@ details p { color: var(--muted); margin: 10px 0 0; max-width: 64ch; }
   .phones .phone img { border-radius: 23px; }
   .p1 { left: -6px; top: 52px; } .p2 { left: calc(50% - 90px); top: 0; } .p3 { left: auto; right: -6px; top: 62px; }
   .strip .wrap { gap: 10px; }
-  .strip div { padding: 0; border: 0; }
+  .strip .wrap > div { padding: 0; border: 0; }
   .strip b { font-size: 22px; }
   .strip span { font-size: 13px; display: block; line-height: 1.3; }
   .pillar { grid-template-columns: 1fr; padding: 28px 22px 0; gap: 10px; }
@@ -265,6 +265,8 @@ details p { color: var(--muted); margin: 10px 0 0; max-width: 64ch; }
   .pillar .shot { width: 210px; margin: 0 auto; }
   .who { grid-template-columns: 1fr; }
   .story { grid-template-columns: 1fr; gap: 10px; }
+  .step { border-left: 0; padding: 26px 0 10px; }
+  .step .mini { margin-left: auto; margin-right: auto; }
   .sticky { display: none; }
   .step .mini { display: block; width: 210px; margin-top: 16px; border-radius: 26px; border: 7px solid var(--frame); overflow: hidden; }
   .step .mini img { display: block; width: 100%; }
