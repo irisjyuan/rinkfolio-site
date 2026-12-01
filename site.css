@@ -317,3 +317,5 @@ details p { color: var(--muted); margin: 10px 0 0; max-width: 64ch; }
 .plain:hover { opacity: .75; }
 .faqcols > div > details:first-child { border-top: 1px solid var(--line); }
 .faqcols > div > h2 { margin-top: 18px; }
+@media (min-width: 761px) { .faqcols { row-gap: 56px; } }
+@media (max-width: 760px) { .faqcols > div > h2 { margin-top: 44px; } .faqcols > div:first-child > h2 { margin-top: 10px; } }
