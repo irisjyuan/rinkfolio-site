@@ -344,3 +344,9 @@ details p { color: var(--muted); margin: 10px 0 0; max-width: 64ch; }
 .social-links a:hover { border-color: var(--blue); }
 .prose .contact-line { color: var(--muted); font-size: 16px; margin-top: 22px; }
 @media (max-width: 760px) { .socials { grid-template-columns: 1fr; } }
+
+/* footer social icons */
+.site-footer .footer-social { display: flex; gap: 10px; margin-top: 18px; }
+.site-footer .footer-social a { display: grid; place-items: center; width: 40px; height: 40px; padding: 0; border-radius: 50%; background: var(--soft); color: var(--ink); }
+.site-footer .footer-social a:hover { color: var(--bg); background: var(--ink); }
+.site-footer .footer-social svg { width: 19px; height: 19px; }
