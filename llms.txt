@@ -6,7 +6,7 @@
 - Find rinks: indoor rinks, outdoor rinks and wild ice locations, with skaters' notes, photos and ratings. Save rinks to visit, mark rinks you've skated at, set home rinks, and share notes and photos about rinks. Missing rinks can be suggested in the app or by email.
 - Community: follow other skaters, share wins and rink visits, react to theirs, and share a profile link or QR code. There are no leaderboards or rankings.
 - Price: free, with no paywalls, no ads and no in-app purchases.
-- Who it's for: figure skaters aged 13 and up (14 in Quebec), at every level from Learn to Skate beginners up, adults included.
+- Who it's for: figure skaters aged 13 and up (older in some countries), at every level from Learn to Skate beginners up, adults included.
 - Made by Iris Yuan, an adult figure skater and software engineer in California. Contact: rinkfolioapp@gmail.com
 
 ## Main pages
