@@ -52,6 +52,8 @@ footer a { color: var(--muted); }
 .button:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
 .store-badge { display: block; width: fit-content; margin: 16px auto 4px; border-radius: 10px; }
 .store-badge img { display: block; height: 54px; width: auto; }
+.store-badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin: 16px 0 4px; }
+.store-badges .store-badge { margin: 0; }
 .store-badge:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
 .hero .avail { font-size: 15px; margin: 8px 0 0; }
 .hero .follow { margin-top: 12px; font-size: 15px; }
