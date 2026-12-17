@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A rink list on Rinkfolio</title>
+<meta name="robots" content="noindex">
+<meta name="apple-itunes-app" content="app-id=6827989419">
+<meta name="description" content="A rink list on Rinkfolio, where figure skaters plan practice, find rinks and meet other skaters.">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="48x48" href="../favicon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="../favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../favicon-192.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rinkfolio">
+<meta property="og:title" content="A rink list on Rinkfolio">
+<meta property="og:description" content="A rink list on Rinkfolio, where figure skaters plan practice, find rinks and meet other skaters.">
+<meta property="og:image" content="https://rinkfolio.com/og.png?v=3">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Rinkfolio: Track practice and find rinks">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../site.css?v=18">
+<style>
+  [hidden] { display: none !important; }
+  .rinklist { --avatar: #d1d1d6; --pin: #2a7fde; --pin-tint: #e8f1fc; }
+  @media (prefers-color-scheme: dark) {
+    .rinklist { --avatar: #48484a; --pin: #5a9ef0; --pin-tint: rgba(90, 158, 240, .2); }
+  }
+  .rinklist { padding: 64px 0 24px; }
+  .rinklist .grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 28px; align-items: start; max-width: 960px; margin: 0 auto; }
+  .rinklist .card { background: var(--bg); border: 1px solid var(--line); border-radius: 30px; box-shadow: var(--shadow); padding: 40px 36px; }
+  .list h1 { font-size: 38px; margin: 0; overflow-wrap: anywhere; }
+  .maker { display: flex; align-items: center; gap: 12px; margin-top: 16px; }
+  .maker .avatar { flex: none; width: 44px; height: 44px; border-radius: 50%; background: var(--avatar); object-fit: cover; display: block; }
+  .maker .avatar.blank { display: flex; align-items: center; justify-content: center; }
+  .maker .avatar.blank svg { fill: #ffffff; }
+  .maker p { margin: 0; overflow-wrap: anywhere; }
+  .maker .by { font-weight: 600; }
+  .maker .at { color: var(--muted); font-size: 15px; }
+  .list .about { color: var(--muted); margin: 18px 0 0; white-space: pre-line; overflow-wrap: anywhere; }
+  .list .count { color: var(--muted); font-size: 15px; font-weight: 600; margin: 28px 0 8px; }
+  .rinks { list-style: none; margin: 0; padding: 0; }
+  .rinks li { display: flex; align-items: center; gap: 14px; padding: 12px 0; border-top: 1px solid var(--line); }
+  .rinks li:first-child { border-top: 0; }
+  .rinks .icon { flex: none; width: 36px; height: 36px; border-radius: 50%; background: var(--pin-tint); display: flex; align-items: center; justify-content: center; }
+  .rinks .icon svg { fill: var(--pin); }
+  .rinks .name { font-weight: 600; margin: 0; overflow-wrap: anywhere; }
+  .rinks .detail { color: var(--muted); font-size: 15px; margin: 2px 0 0; overflow-wrap: anywhere; }
+  .join h2 { font-size: 26px; line-height: 1.25; margin: 0 0 20px; }
+  .join .store { display: inline-block; width: fit-content; }
+  .join .store img { display: block; height: 54px; width: auto; }
+  .join .stores { display: flex; flex-wrap: wrap; gap: 16px; }
+  .join .say { color: var(--muted); margin: 16px 0 0; }
+  .join .after { border-top: 1px solid var(--line); margin-top: 24px; padding-top: 20px; }
+  .join .after p { margin: 0 0 14px; color: var(--muted); }
+  .join .open { display: block; text-align: center; }
+  .site-footer { margin-top: 72px; }
+  @media (max-width: 760px) {
+    .rinklist { padding: 28px 0 8px; }
+    .rinklist .grid { grid-template-columns: 1fr; gap: 18px; }
+    .rinklist .card { padding: 30px 22px; border-radius: 26px; }
+    .list h1 { font-size: 30px; }
+    .join h2 { font-size: 22px; }
+  }
+</style>
+</head>
+<body>
+<header class="site-header"><div class="wrap"><a class="brand" href="../"><img src="../logo.png" alt="" width="30" height="30">Rinkfolio</a><nav class="nav" aria-label="Menu"><a href="../story">Our story</a><a href="../faq">FAQ</a><a href="../support">Support</a><a class="pill" href="https://apps.apple.com/app/rinkfolio/id6827989419">Get the app</a></nav></div></header>
+<main class="pagehead rinklist">
+<div class="wrap"><div class="grid">
+  <section class="card list" aria-live="polite">
+    <h1 id="title">A rink list on Rinkfolio</h1>
+    <div class="maker" id="maker" hidden>
+      <img class="avatar" id="avatar" alt="" hidden>
+      <div class="avatar blank" id="avatar-blank" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26"><circle cx="12" cy="8" r="4.2"></circle><path d="M3.5 21c.9-4.4 4.4-7 8.5-7s7.6 2.6 8.5 7z"></path></svg></div>
+      <div><p class="by" id="by"></p><p class="at" id="handle" hidden></p></div>
+    </div>
+    <p class="about" id="about" hidden></p>
+    <p class="count" id="count" hidden></p>
+    <ul class="rinks" id="rinks" hidden></ul>
+  </section>
+
+  <section class="card join">
+    <h2 id="join-title">Rinkfolio is where figure skaters plan practice, find rinks and meet other skaters.</h2>
+    <div id="for-iphone" hidden>
+      <a class="store" id="store" href="#" hidden><img src="../app-store-badge.svg" alt="Download on the App Store" width="162" height="54"></a>
+      <p class="say" id="store-soon" hidden>Rinkfolio is coming to the App Store soon.</p>
+      <div class="after" id="after">
+        <p>Once you've signed up, come back here to open this list in Rinkfolio.</p>
+        <a class="btn open" id="open" href="rinkfolio://l/">Open in Rinkfolio</a>
+      </div>
+    </div>
+    <div id="for-android" hidden>
+      <a class="store" href="https://play.google.com/store/apps/details?id=com.irisjyuan.rinkfolio"><img src="../google-play-badge.png" alt="Get it on Google Play" width="181" height="54"></a>
+      <div class="after" id="after-android">
+        <p>Once you've signed up, come back here to open this list in Rinkfolio.</p>
+        <a class="btn open" id="open-android" href="rinkfolio://l/">Open in Rinkfolio</a>
+      </div>
+    </div>
+    <div id="for-computer" hidden>
+      <div class="stores"><a class="store" href="https://apps.apple.com/app/rinkfolio/id6827989419"><img src="../app-store-badge.svg" alt="Download on the App Store" width="162" height="54"></a><a class="store" href="https://play.google.com/store/apps/details?id=com.irisjyuan.rinkfolio"><img src="../google-play-badge.png" alt="Get it on Google Play" width="181" height="54"></a></div>
+      <p class="say">Rinkfolio is on the App Store and Google Play. Open this link on your phone to get it.</p>
+    </div>
+  </section>
+</div></div>
+</main>
+
+<footer class="site-footer"><div class="wrap"><div class="cols">
+<div><a class="brand" href="../"><img src="../logo.png" alt="" width="30" height="30">Rinkfolio</a><p>Your comprehensive figure skating companion.</p><div class="footer-social"><a href="https://www.instagram.com/rinkfolio/" aria-label="Rinkfolio on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.tiktok.com/@rinkfolio" aria-label="Rinkfolio on TikTok"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.53.02C13.84 0 15.14.01 16.44 0c.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a><a href="https://www.youtube.com/@rinkfolio" aria-label="Rinkfolio on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6z"/></svg></a><a href="mailto:rinkfolioapp@gmail.com" aria-label="Email Rinkfolio at rinkfolioapp@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg></a></div></div>
+<div><h2>The app</h2><a href="https://apps.apple.com/app/rinkfolio/id6827989419">App Store</a><a href="https://play.google.com/store/apps/details?id=com.irisjyuan.rinkfolio">Google Play</a></div>
+<div><h2>Rinkfolio</h2><a href="../story">Our story</a><a href="../faq">FAQ</a><a href="../support">Support</a></div>
+<div><h2>Legal</h2><a href="../privacy">Privacy</a><a href="../terms">Terms</a><a href="../child-safety">Child safety</a><a href="../support#intimate">Remove an intimate image</a><a href="../fr/" hreflang="fr-CA" lang="fr-CA">Français</a></div>
+</div><p class="fine">Rinkfolio by Iris Yuan</p></div></footer>
+
+<script>
+(function () {
+  // The App Store page, once Rinkfolio has one. Until it's set, the page says it's coming soon.
+  var APP_STORE_URL = "https://apps.apple.com/app/rinkfolio/id6827989419";
+
+  // rinkfolio.com reads the live database; anywhere else (a copy on your Mac, say) reads staging.
+  // Both keys are the apps' public ones: they allow only what the database's rules allow.
+  var live = location.hostname === "rinkfolio.com" || location.hostname === "www.rinkfolio.com";
+  var DB = live
+    ? { url: "https://wdgsepvbwefcvvkqglsl.supabase.co", key: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6IndkZ3NlcHZid2VmY3Z2a3FnbHNsIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTIwNzI4MzIsImV4cCI6MjEwNzY0ODgzMn0.BxHImP-DClkU-ehXVlJ8-hIq-UIydyIV69LNJFnn-N0" }
+    : { url: "https://pzsowatjlndooobqmmqr.supabase.co", key: "sb_publishable_L8SnHyLsheJ_D_KRNqicXg_EZCbeE0h" };
+
+  var $ = function (id) { return document.getElementById(id); };
+  // A list's link: rinkfolio.com/l/?k=<code>, the code made of A-Z, a-z, 0-9, - and _.
+  var raw = (new URLSearchParams(location.search).get("k") || "").trim();
+  var code = /^[A-Za-z0-9_-]{10,40}$/.test(raw) ? raw : null;
+
+  // Which way in: an iPhone or iPad gets the App Store, Android Google Play, computers both badges and a line.
+  var ua = navigator.userAgent;
+  var isApple = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var isAndroid = /Android/.test(ua);
+  if (isApple) {
+    $("for-iphone").hidden = false;
+    if (APP_STORE_URL) { $("store").href = APP_STORE_URL; $("store").hidden = false; }
+    else { $("store-soon").hidden = false; }
+  } else if (isAndroid) {
+    $("for-android").hidden = false;
+  } else {
+    $("for-computer").hidden = false;
+  }
+
+  if (!code) { notWorking(); return; }
+  $("open").href = $("open-android").href = "rinkfolio://l/" + encodeURIComponent(code);
+
+  fetch(DB.url + "/rest/v1/rpc/rink_list_by_code", {
+    method: "POST",
+    headers: { "apikey": DB.key, "Content-Type": "application/json" },
+    body: JSON.stringify({ p_code: code })
+  })
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function (list) { if (list && list.username) showList(list); else notWorking(); })
+    // Couldn't reach the database: the title stays general, and the way in still works.
+    .catch(function () {});
+
+  function showList(list) {
+    var listName = list.name && list.name.trim() ? list.name.trim() : "A rink list";
+    $("title").textContent = listName;
+    document.title = listName + " on Rinkfolio";
+
+    // By its maker: their photo and name too, when their profile link shows them.
+    var name = list.maker_name && list.maker_name.trim() ? list.maker_name.trim() : null;
+    $("by").textContent = "by " + (name || "@" + list.username);
+    if (name) { $("handle").textContent = "@" + list.username; $("handle").hidden = false; }
+    if (list.avatar_path) {
+      $("avatar").src = DB.url + "/storage/v1/object/public/avatars/" + list.avatar_path.split("/").map(encodeURIComponent).join("/");
+      $("avatar").alt = (name || "@" + list.username) + "'s photo";
+      $("avatar").hidden = false;
+      $("avatar-blank").hidden = true;
+    }
+    $("maker").hidden = false;
+
+    if (list.description && list.description.trim()) {
+      $("about").textContent = list.description.trim();
+      $("about").hidden = false;
+    }
+
+    var rinks = list.rinks || [];
+    $("count").textContent = rinks.length === 0 ? "This list doesn't have any rinks yet."
+      : rinks.length === 1 ? "1 rink" : rinks.length + " rinks";
+    $("count").hidden = false;
+    var ul = $("rinks");
+    rinks.forEach(function (rink) {
+      var li = document.createElement("li");
+      var icon = document.createElement("span");
+      icon.className = "icon";
+      icon.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.6A2.6 2.6 0 1 1 12 6.4a2.6 2.6 0 0 1 0 5.2z"></path></svg>';
+      var text = document.createElement("div");
+      var title = document.createElement("p");
+      title.className = "name";
+      title.textContent = rink.name && rink.name.trim() ? rink.name.trim() : (rink.kind === "wild_ice" ? "Unnamed wild ice" : "Unnamed rink");
+      text.appendChild(title);
+      var line = detail(rink);
+      if (line) {
+        var p = document.createElement("p");
+        p.className = "detail";
+        p.textContent = line;
+        text.appendChild(p);
+      }
+      li.appendChild(icon);
+      li.appendChild(text);
+      ul.appendChild(li);
+    });
+    ul.hidden = rinks.length === 0;
+  }
+
+  // "San Jose, CA · Indoor", "Ottawa, Canada · Outdoor", as in the app (town, then type), with
+  // "Closed" for a rink that's closed.
+  function detail(rink) {
+    var kinds = { indoor: "Indoor", outdoor: "Outdoor", wild_ice: "Wild ice" };
+    var parts = [town(rink), kinds[rink.kind]];
+    if (rink.closed) parts.push("Closed");
+    return parts.filter(Boolean).join(" · ");
+  }
+
+  // "San Jose, CA" for US rinks (the state), "Ottawa, Canada" elsewhere (the country).
+  function town(rink) {
+    var cc = (rink.country_code || "").toUpperCase();
+    var region = cc === "US" ? (rink.state || "").toUpperCase() : countryName(cc);
+    var parts = [rink.city, region].map(function (s) { return (s || "").trim(); }).filter(Boolean);
+    // "Singapore", not "Singapore, Singapore".
+    if (parts.length === 2 && parts[0].toLowerCase() === parts[1].toLowerCase()) parts.pop();
+    return parts.join(", ");
+  }
+
+  // "Canada", "UK": the common short English name where there is one, else the full one.
+  var SHORT_NAMES = { GB: "UK", AE: "UAE", US: "USA", BA: "Bosnia and Herzegovina", CD: "DR Congo", CG: "Congo",
+    HK: "Hong Kong", MO: "Macao", MM: "Myanmar", PS: "Palestine", VA: "Vatican City" };
+  function countryName(cc) {
+    if (!cc) return "";
+    if (SHORT_NAMES[cc]) return SHORT_NAMES[cc];
+    try { return new Intl.DisplayNames(["en"], { type: "region" }).of(cc) || cc; } catch (e) { return cc; }
+  }
+
+  function notWorking() {
+    $("title").textContent = "This list isn't shared anymore";
+    $("maker").hidden = true;
+    $("about").textContent = "Ask whoever sent it for a new link.";
+    $("about").hidden = false;
+    $("count").hidden = true;
+    $("rinks").hidden = true;
+    $("after").hidden = $("after-android").hidden = true;
+    document.title = "Rinkfolio";
+  }
+})();
+</script>
+</body>
+</html>
